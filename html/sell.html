@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sell_Page</title>
+  <link rel="stylesheet" href="../css/sell.css">
+  <script src="https://kit.fontawesome.com/d792cef6f0.js" crossorigin="anonymous"></script>
+  <!-- <script src="https://cdn.tailwindcss.com"></script> -->
+</head>
+<body>
+<!--  Main navbar  -->
+<nav class="navbar-t">
+  <button class="menu-toggle"><i class="fa-solid fa-bars"></i></button>
+  <div class="left">
+      <!-- Auth Links will be dynamically updated here -->
+      <p id="auth-links">Hi! <a href="login.html">Sign in</a> or <a href="signup.html">register</a></p>
+      <p><a href="ebayDailyDeals.html">Daily Deals</a></p>
+      <p><a href="brandoutlet.html">Brand Outlet</a></p>
+      <p><a href="giftcard.html">Gift Cards</a></p>
+      <p><a href="help&contact.html">Help & Support</a></p>
+  </div>
+  <ul class="menu">
+      <li><a href="sell.html">Sell</a></li>
+      <li><a href="wishlist.html">Wishlist</a> <i class="fa-solid fa-angle-down"></i></li>
+      <li><a href="wishlist.html">My eBay</a> <i class="fa-solid fa-angle-down"></i></li>
+      <a href="#"><i class="fa-regular fa-bell"></i></a>
+      <a href="shoppingcart.html"><i class="fa-solid fa-cart-shopping"></i></a>
+  </ul>
+</nav>
+
+    <nav class="navbar-b">
+      <a href="../index.html"><img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/EBay_logo.svg" alt="eBay Logo" class="logo"></a>
+        <div class="category-dropdown">
+            <p class="category-btn">Shop by Category <i class="fa-solid fa-angle-down"></i> </p>
+            <div class="dropdown-content">
+                <div class="column">
+                    <h4>Motors</h4>
+                    <p>Parts & Accessories</p>
+                    <p>Cars & Trucks</p>
+                    <p>Motorcycles</p>
+                    <p>Other Vehicles</p>
+                </div>
+                <div class="column">
+                    <h4>Electronics</h4>
+                    <p>Computers, Tablets & Network Hardware</p>
+                    <p>Cell Phones, Smart Watches & Accessories</p>
+                    <p>Video Games & Consoles</p>
+                    <p>Cameras & Photo</p>
+                </div>
+                <div class="column">
+                    <h4>Collectibles & Art</h4>
+                    <p>Trading Cards</p>
+                    <p>Collectibles</p>
+                    <p>Coins & Paper Money</p>
+                    <p>Sports Memorabilia</p>
+                </div>
+                <div class="column">
+                    <h4>Home & Garden</h4>
+                    <p>Yard, Garden & Outdoor Living Items</p>
+                    <p>Tools & Workshop Equipment</p>
+                    <p>Home Improvement</p>
+                    <p>Kitchen, Dining & Bar Supplies</p>
+                </div>
+            </div>
+        </div>
+        <div class="search-container">
+            <i class="fa-solid fa-magnifying-glass"></i><input type="text" placeholder="Search for anything" class="search-input">
+            <select class="category-dropdown">
+                <option>All Categories</option>
+                <option>Electronics</option>
+                <option>Fashion</option>
+                <option>Home & Garden</option>
+                <option>Jewellery</option>
+                <option>Men's Wear</option>
+                <option>Women's Wear</option>
+            </select>
+            
+        </div>
+        <button class="search-button">Search</button>
+        <a href="ebayAdvance.html" class="advanced-search">Advanced</a>
+    </nav> <hr>
+
+<!--   main nav bar end -->
+
+    <!-- second nav -->
+     <div class="page-nav">
+      <h2>Selling</h2>
+      <span><a style="padding-left: 20px;" href="#">Business selling</a>
+        <a style="padding-left: 20px;"  href="#">Tips for listing</a>
+        <a style="padding-left: 20px;"  href="#">FAQ</a>
+        <a style="padding-left: 20px;"  href="#">My eBay</a>
+        <a style="padding-left: 20px;"  href="#"><button style="border-radius: 10px; background-color: #3460E9; color: white;padding: 10px;">List an item</button></a></span>
+     </div>
+
+     <!-- banner section -->
+      <div class="banner" >
+        <div class="banner-item" style="box-shadow:rgba(0, 0, 0, 0.24) 3px 3px 8px 3px;">
+          <h1 style="font-weight: 900;">Make money selling on eBay</h1>
+          <p style="font-size: large;">Sell your items fast—millions of buyers are waiting.</p>
+
+          <a href="#"><button style="color: white;background-color: #3460E9;border-radius: 10px;height: 40px; width: 250px; font-size: 29px;">List an item</button></a>
+        </div>
+      </div>
+
+      <!-- basics section -->
+      <div  style="padding-left: 30px;>
+        <h1">Learn the basics</h1>
+      <p>Here's what you need to know to start selling.</p>
+      </div>
+
+       <div class="basics">
+        
+        <div class="basics-item">
+          <h1>1</h1>
+        <h2>List your item</h2>
+        <p>You can list new or used items and pay a final value fee only when it sells. Learn more about fees- opens in new window or tab..</p>
+        </div>
+
+        <div class="basics-item">
+          <h1>2</h1>
+        <h2>Get seller protection</h2>
+        <p>You’re protected by policies, monitoring, and our customer service team.</p>
+        </div>
+
+        <div class="basics-item">
+          <h1>3</h1>
+        <h2>Choose when you get paid</h2>
+        <p>You can schedule either daily or weekly payouts, and we'll deposit your earnings directly into your bank account.</p>
+        </div>
+       </div>
+
+       <!-- lower banner -->
+        <div class="lower-banner">
+          <div class="lower-banner-item">
+            <h1>Selling as a business? We make it easy</h1>
+            <p>We’ve got powerful tools to help you manage your inventory and orders, track your sales, and build your brand.</p>
+          </div>
+          <div id="lower-banner-img" class="lower-banner-item">
+            
+          </div>
+        </div>
+
+        <!-- listing section -->
+         <div style="margin-left: 30px;"><h1>Create a great listing</h1>
+          <p>Here’s six ways to set yourself up for success.</p></div>
+         <div class="listing-container">
+          <div style="background-color: antiquewhite;" class="listing-item">
+            <h1>Write a standout title</h1>
+            <p>We’ll recommend search terms that buyers often use, so be sure to add these in the title.
+             </p>
+             <p> Avoid all caps and focus on specific details like brand, model, size, and color.</p>
+          </div>
+          <div style="background-color: beige;" class="listing-item">
+            <h1>Take high-quality photos</h1>
+            <p>Snap your items from multiple angles in a well-lit place, and capture any blemishes for transparency.</p>
+            <p>
+              
+              On the eBay app, you can clean up your images and add a white background.</p>
+          </div>
+          <div style="background-color: blanchedalmond;" class="listing-item">
+            <h1>Pick a purchase format</h1>
+            <p>
+              If you want to sell your item quickly, Buy it Now is probably the best format for you.
+              </p>
+              <p>Otherwise, if you want to try your luck and shoot for the best possible price, choose Auction.</p>
+          </div>
+         </div>
+
+         <!-- last banner -->
+          <div class="lastbanner" style="box-shadow:rgba(0, 0, 0, 0.24) 3px 3px 8px 3px;">
+            <div class="lastbanner-item" style="box-shadow:rgba(0, 0, 0, 0.24) 3px 3px 8px 3px;">
+              <h1>You've got this.</h1> 
+              <p>We've got your back.
+                </p>
+                <a href="#"><button style="color: white;background-color: #3460E9;border-radius: 10px;width: 150px;height: 30px; ">List an item</button></a>
+            </div>
+          </div>
+
+          <footer class="same-footer">
+            <p>
+              Copyright © 1995-2025 eBay Inc. All Rights Reserved.
+              <a href="#" class="same-link">Accessibility</a>,
+              <a href="#" class="same-link">User Agreement</a>,
+              <a href="#" class="same-link">Privacy</a>,
+              <a href="#" class="same-link">Payments Terms of Use</a>,
+              <a href="#" class="same-link">Cookies</a>,
+              <a href="#" class="same-link">CA Privacy Notice</a>,
+              <a href="#" class="same-link">Your Privacy Choices</a>, and
+              <a href="#" class="same-link">AdChoice</a>.
+            </p>
+          </footer>
+          
+</body>
+</html>
+
+<script type="module">
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/11.2.0/firebase-app.js";
+  import { getAuth, signOut } from "https://www.gstatic.com/firebasejs/11.2.0/firebase-auth.js";
+  import { getDatabase, ref, get } from "https://www.gstatic.com/firebasejs/11.2.0/firebase-database.js";
+
+  const firebaseConfig = {
+      apiKey: "AIzaSyA-8DveOlIlHvyK813rJbm4q-xTpdtb9n0",
+      authDomain: "users-database-e953e.firebaseapp.com",
+      databaseURL: "https://users-database-e953e-default-rtdb.asia-southeast1.firebasedatabase.app",
+      projectId: "users-database-e953e",
+      storageBucket: "users-database-e953e.firebasestorage.app",
+      messagingSenderId: "622398829390",
+      appId: "1:622398829390:web:930571c5fb5aa985a3641f",
+  };
+
+  const app = initializeApp(firebaseConfig);
+  const auth = getAuth();
+  const authLinksDiv = document.getElementById("auth-links");
+
+  const checkLoginState = () => {
+      const isLoggedIn = localStorage.getItem('isLoggedIn') === 'true'; // Check if user is logged in
+      if (isLoggedIn) {
+          const userName = localStorage.getItem('userName');
+          authLinksDiv.innerHTML = `
+              Hi, ${userName}
+              <a href="#" class="logout">Logout</a>
+          `;
+      } else {
+          authLinksDiv.innerHTML = `
+              Hi! <a href="login.html">Sign in</a> or 
+              <a href="signup.html">register</a>
+          `;
+      }
+  };
+
+  window.onload = checkLoginState;
+
+  auth.onAuthStateChanged((user) => {
+      if (user) {
+          const userRef = ref(getDatabase(), "users/" + user.uid);
+          get(userRef).then((snapshot) => {
+              if (snapshot.exists()) {
+                  const userData = snapshot.val();
+                  const userFirstName = userData.personal_Firstname; 
+                  localStorage.setItem('isLoggedIn', 'true');
+                  localStorage.setItem('userName', userFirstName);
+              }
+          });
+      } else {
+          localStorage.setItem('isLoggedIn', 'false');
+          localStorage.removeItem('userName');
+      }
+      checkLoginState();
+  });
+
+  const logoutUser = () => {
+      signOut(auth)
+          .then(() => {
+              localStorage.setItem('isLoggedIn', 'false');
+              localStorage.removeItem('userName');
+              window.location.href = "login.html"; // Redirect to login
+          })
+          .catch((error) => {
+              console.error("Error logging out:", error);
+          });
+  };
+
+  document.body.addEventListener("click", (event) => {
+      if (event.target && event.target.classList.contains("logout")) {
+          logoutUser();
+      }
+  });
+
+  const searchInput = document.querySelector(".search-input");
+  const searchbutton = document.querySelector(".search-button");
+  let productName;
+  searchInput.addEventListener("input", (e) => {
+    productName = e.target.value;
+  });
+  searchbutton.addEventListener("click", (e) => {
+    console.log(productName);
+
+    fetch(
+      "https://products-database-7e889-default-rtdb.asia-southeast1.firebasedatabase.app/.json"
+    )
+      .then((res) => res.json())
+      .then((data) => {
+        let filteringData = Object.values(data).filter((item) => {
+          return (
+            item.name &&
+            item.name.toLowerCase().includes(productName.toLowerCase())
+          );
+        });
+
+        // console.log(filteringData);
+        // if (filteringData.length > 0) {
+        localStorage.setItem('filteredProducts', JSON.stringify(filteringData));
+        window.location.href = "laptop.html";
+    // }
+      })
+      .catch((err) => {
+        console.error("Error fetching data:", err);
+      });
+    searchInput.value = "";
+  });
+</script>
